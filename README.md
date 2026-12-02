@@ -49,7 +49,7 @@ Results are written to `./outputs` (or to Google Drive when run in Colab).
 
 ## Citation
 
-Archived release: H. Hamam, *Photon cost of distinguishing optical modes from intensity images at fixed fractional Fourier angles: code and data*, Zenodo (2026). All versions: https://doi.org/10.5281/zenodo.24753545.
+Archived release: H. Hamam, *Photon cost of distinguishing optical modes from intensity images at fixed fractional Fourier angles: code and data*, version v1.1.0, Zenodo (2026), https://doi.org/10.5281/zenodo.24757901. All versions: https://doi.org/10.5281/zenodo.24753545.
 
 ## License
 
