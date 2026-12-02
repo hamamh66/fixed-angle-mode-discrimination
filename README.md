@@ -1,6 +1,6 @@
 # Photon cost of distinguishing optical modes from intensity images at fixed fractional Fourier angles
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24753546.svg)](https://doi.org/10.5281/zenodo.24753546)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24753545.svg)](https://doi.org/10.5281/zenodo.24753545)
 
 Author: Habib Hamam.
 
@@ -19,8 +19,12 @@ Intensity images recorded after fractional Fourier transforms (propagation plane
 | `data/K_equals_D_benchmark.json` | D equally spaced angles: smallest mean affinity deficit over optimized orthogonal pairs |
 | `data/adaptive_angle.json` | One angle chosen after the pair is known: hard pairs and optimized general pairs |
 | `data/blur_resolution.json` | Gaussian blur and pixel integration: explicit pair at all angles and at D equally spaced angles |
+| `data/strengthened_bound.json` | Explicit pair with the larger displacement a² = 12D/25: affinity deficits against the bound 48 exp(−6L/25), and both certified photon bounds |
+| `data/randomized_menus.json` | Private random menus (D = 96, N = 100): mean Bayes-error bounds, Monte Carlo estimates, fixed-menu and pair-informed benchmarks |
 | `figures/photon_budget_vs_D.pdf` | Photon lower bounds against D (Fig. 1 of the article) |
 | `figures/growth_rate_vs_gap.pdf` | Growth rate against the largest-gap parameter sin(g/2) (Fig. 2 of the article) |
+| `figures/photon_bound_vs_L.pdf` | Certified and computed photon bounds against L = D sin(g/2) (Fig. 3 of the article) |
+| `figures/randomized_menus.pdf` | Bayes error against the number of angles for private random menus (Fig. 4 of the article) |
 
 ## What the notebook does
 
@@ -31,19 +35,21 @@ Intensity images recorded after fractional Fourier transforms (propagation plane
 5. Verifies the exact angular-sampling identity at K = D and searches for the worst pair at D equally spaced angles.
 6. Recomputes the smallest rate in extended precision and confirms selected photon budgets by Monte Carlo simulation of the likelihood-ratio test.
 7. Evaluates a single angle chosen after the pair is known, and the effect of Gaussian blur and pixel integration.
+8. Checks the strengthened lower bound on the explicit pair with the larger displacement and compares the certified bounds with the optimized pairs.
+9. Simulates private random menus of K angles and compares them with a fixed menu and with a single pair-informed angle.
 
 ## Running it
 
 Requirements: Python 3 with NumPy, SciPy and Matplotlib (tested with Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1).
 
-- Default: the optimization results are read from `data/two_lobe_sweep.json`; the whole notebook runs in about ten minutes on two CPU cores.
+- Default: the optimization results are read from `data/two_lobe_sweep.json`; the whole notebook runs in about fifteen minutes on two CPU cores.
 - `RECOMPUTE_SWEEP = True`: reruns the full search, about twenty minutes more.
 
 Results are written to `./outputs` (or to Google Drive when run in Colab).
 
 ## Citation
 
-Archived release: H. Hamam, *Photon cost of distinguishing optical modes from intensity images at fixed fractional Fourier angles: code and data*, version v1.0.0, Zenodo (2026), https://doi.org/10.5281/zenodo.24753546.
+Archived release: H. Hamam, *Photon cost of distinguishing optical modes from intensity images at fixed fractional Fourier angles: code and data*, Zenodo (2026). All versions: https://doi.org/10.5281/zenodo.24753545.
 
 ## License
 
