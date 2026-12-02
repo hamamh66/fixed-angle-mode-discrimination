@@ -1,0 +1,20 @@
+{
+  "title": "Photon cost of distinguishing optical modes from intensity images at fixed fractional Fourier angles: code and data",
+  "upload_type": "software",
+  "description": "Notebook and data reproducing the numerical results, tables and figures of the article 'Photon cost of distinguishing optical modes from intensity images at fixed fractional Fourier angles'.",
+  "creators": [
+    {
+      "name": "Hamam, Habib",
+      "affiliation": "Université de Moncton"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "fractional Fourier transform",
+    "phase retrieval",
+    "optical mode discrimination",
+    "homodyne tomography",
+    "photon-limited measurement",
+    "Hermite-Gaussian modes"
+  ]
+}

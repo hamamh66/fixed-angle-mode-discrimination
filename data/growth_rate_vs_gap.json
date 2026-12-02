@@ -1,0 +1,142 @@
+[
+ {
+  "design": "jittered",
+  "family": "elongated",
+  "K": 4,
+  "s": 0.4653103114473546,
+  "rate": 0.22067438200787756
+ },
+ {
+  "design": "jittered",
+  "family": "elongated",
+  "K": 6,
+  "s": 0.3354040796280168,
+  "rate": 0.1443236998215897
+ },
+ {
+  "design": "jittered",
+  "family": "elongated",
+  "K": 8,
+  "s": 0.24176833143249388,
+  "rate": 0.1053399116616986
+ },
+ {
+  "design": "jittered",
+  "family": "elongated",
+  "K": 12,
+  "s": 0.18102746535157432,
+  "rate": 0.08251863041343663
+ },
+ {
+  "design": "jittered",
+  "family": "elongated",
+  "K": 16,
+  "s": 0.13958787166768175,
+  "rate": 0.06614947641846017
+ },
+ {
+  "design": "jittered",
+  "family": "round",
+  "K": 4,
+  "s": 0.4653103114473546,
+  "rate": 0.21816529440364807
+ },
+ {
+  "design": "jittered",
+  "family": "round",
+  "K": 6,
+  "s": 0.3354040796280168,
+  "rate": 0.13717838878344119
+ },
+ {
+  "design": "jittered",
+  "family": "round",
+  "K": 8,
+  "s": 0.24176833143249388,
+  "rate": 0.08509678572553526
+ },
+ {
+  "design": "jittered",
+  "family": "round",
+  "K": 12,
+  "s": 0.18102746535157432,
+  "rate": 0.05922811590943738
+ },
+ {
+  "design": "jittered",
+  "family": "round",
+  "K": 16,
+  "s": 0.13958787166768175,
+  "rate": 0.04070559796488016
+ },
+ {
+  "design": "golden",
+  "family": "elongated",
+  "K": 4,
+  "s": 0.5646348864175502,
+  "rate": 0.28313449116007433
+ },
+ {
+  "design": "golden",
+  "family": "elongated",
+  "K": 6,
+  "s": 0.3623748900804803,
+  "rate": 0.15991814573036392
+ },
+ {
+  "design": "golden",
+  "family": "elongated",
+  "K": 8,
+  "s": 0.22717523812546497,
+  "rate": 0.09816930520328633
+ },
+ {
+  "design": "golden",
+  "family": "elongated",
+  "K": 12,
+  "s": 0.22717523812546497,
+  "rate": 0.09875216162886803
+ },
+ {
+  "design": "golden",
+  "family": "elongated",
+  "K": 16,
+  "s": 0.14116551077670186,
+  "rate": 0.06699160099606451
+ },
+ {
+  "design": "golden",
+  "family": "round",
+  "K": 4,
+  "s": 0.5646348864175502,
+  "rate": 0.2831344910108075
+ },
+ {
+  "design": "golden",
+  "family": "round",
+  "K": 6,
+  "s": 0.3623748900804803,
+  "rate": 0.15275917546015738
+ },
+ {
+  "design": "golden",
+  "family": "round",
+  "K": 8,
+  "s": 0.22717523812546497,
+  "rate": 0.07764733860937224
+ },
+ {
+  "design": "golden",
+  "family": "round",
+  "K": 12,
+  "s": 0.22717523812546497,
+  "rate": 0.07745948655319747
+ },
+ {
+  "design": "golden",
+  "family": "round",
+  "K": 16,
+  "s": 0.14116551077670186,
+  "rate": 0.04120509615195114
+ }
+]
