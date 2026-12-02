@@ -1,5 +1,7 @@
 # Photon cost of distinguishing optical modes from intensity images at fixed fractional Fourier angles
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24753546.svg)](https://doi.org/10.5281/zenodo.24753546)
+
 Author: Habib Hamam.
 
 Code and data for the article *Photon cost of distinguishing optical modes from intensity images at fixed fractional Fourier angles*.
@@ -38,6 +40,10 @@ Requirements: Python 3 with NumPy, SciPy and Matplotlib (tested with Python 3.13
 - `RECOMPUTE_SWEEP = True`: reruns the full search, about twenty minutes more.
 
 Results are written to `./outputs` (or to Google Drive when run in Colab).
+
+## Citation
+
+Archived release: H. Hamam, *Photon cost of distinguishing optical modes from intensity images at fixed fractional Fourier angles: code and data*, version v1.0.0, Zenodo (2026), https://doi.org/10.5281/zenodo.24753546.
 
 ## License
 
